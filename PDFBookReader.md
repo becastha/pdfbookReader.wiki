@@ -14,7 +14,17 @@ An application that can extract and manages various document elements including 
 
 ## System Architecture
 
+### Component Breakdown
 
+#### API Layer
+
+- REST API endpoints
+- Request validation
+- Rate limiting
+
+#### Upload Service
+- Storage management
+- 
 
 
 
