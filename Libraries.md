@@ -11,7 +11,18 @@ reason to use :
 go get github.com/pdfcpu/pdfcpu/pkg/api
 ```
 
+### pq
+
+database driver 
+
+```cmd
+go get github.com/lib/pq@latest
+```
+
 ## External Libraries
 
 ### [Poppler](https://poppler.freedesktop.org/)
 - Text extraction 
+
+
+
